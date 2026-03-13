@@ -1,0 +1,86 @@
+╔════════════════════════════════════════════════════════════╗
+║                                                            ║
+║              🌊 TRÂNSITO ZEN - LANDING PAGE 🌊            ║
+║                                                            ║
+║              Instituto Gaia Soul · Parceiro UNESCO        ║
+║                                                            ║
+╚════════════════════════════════════════════════════════════╝
+
+
+📋 O QUE É ESTE PROJETO?
+═══════════════════════════════════════════════════════════
+
+Landing page profissional para venda do e-book "Trânsito Zen"
+Desenvolvida com HTML5, CSS3 e JavaScript puro.
+Design responsivo seguindo as cores do Instituto Gaia Soul.
+
+
+🚀 COMEÇO RÁPIDO
+═══════════════════════════════════════════════════════════
+
+1. Leia o arquivo: QUICK-START.md
+2. Adicione 3 imagens na pasta: assets/images/
+   - marcelo-telles.jpg
+   - og-image.jpg  
+   - favicon.ico
+3. Configure o link de pagamento no index.html
+4. Publique no GitHub Pages, Netlify ou Vercel
+
+
+📁 ARQUIVOS IMPORTANTES
+═══════════════════════════════════════════════════════════
+
+index.html              → Página principal (abra no navegador)
+styles.css              → Estilos e cores
+script.js               → Interatividade
+privacidade.html        → Política de Privacidade (LGPD)
+termos.html             → Termos de Uso
+
+QUICK-START.md          → Guia rápido de início
+README.md               → Documentação completa
+RESUMO-EXECUTIVO.md     → Visão geral do projeto
+CHECKLIST-LANCAMENTO.md → Lista pré-lançamento
+COMO-ADICIONAR-IMAGENS.md → Tutorial de imagens
+GUIA-IMAGENS.md         → Otimização de imagens
+ESTRATEGIA-MARKETING.md → Campanhas de tráfego
+
+
+✅ ESTÁ PRONTO?
+═══════════════════════════════════════════════════════════
+
+SIM! A landing page está 100% funcional.
+
+Falta apenas:
+□ Adicionar 3 imagens
+□ Configurar link de pagamento
+□ Escolher hospedagem
+
+
+🎯 PARA COMEÇAR AGORA
+═══════════════════════════════════════════════════════════
+
+1. Abra o arquivo: QUICK-START.md
+   (Tem tudo que você precisa em 1 página)
+
+2. Ou abra o index.html no navegador
+   (Funciona mesmo sem servidor!)
+
+
+📞 PRECISA DE AJUDA?
+═══════════════════════════════════════════════════════════
+
+Todos os arquivos .md têm instruções detalhadas.
+Comece pelo QUICK-START.md
+
+
+🌊 INSTITUTO GAIA SOUL
+═══════════════════════════════════════════════════════════
+
+Parceiro Oficial UNESCO - Década do Oceano 2021-2030
+contato@institutogaiasoul.com.br
+
+
+═══════════════════════════════════════════════════════════
+Desenvolvido com 💚 em Março de 2026
+Transformando trajetos em momentos de paz
+═══════════════════════════════════════════════════════════

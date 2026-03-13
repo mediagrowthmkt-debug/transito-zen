@@ -1,0 +1,172 @@
+# ═══════════════════════════════════════════════════════════
+# GITIGNORE - TRÂNSITO ZEN
+# Instituto Gaia Soul
+# ═══════════════════════════════════════════════════════════
+
+# ═══════════════════════════════════════════════════════════
+# SISTEMA OPERACIONAL
+# ═══════════════════════════════════════════════════════════
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+.directory
+
+
+# ═══════════════════════════════════════════════════════════
+# EDITORES E IDEs
+# ═══════════════════════════════════════════════════════════
+
+# Visual Studio Code
+.vscode/
+*.code-workspace
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# WebStorm / PhpStorm / IntelliJ
+.idea/
+*.iml
+
+
+# ═══════════════════════════════════════════════════════════
+# ARQUIVOS TEMPORÁRIOS
+# ═══════════════════════════════════════════════════════════
+
+# Backups
+*.backup
+*.bak
+*.old
+*~
+
+# Logs
+*.log
+logs/
+
+# Temporários
+tmp/
+temp/
+
+
+# ═══════════════════════════════════════════════════════════
+# NODE MODULES (se usar build tools no futuro)
+# ═══════════════════════════════════════════════════════════
+
+node_modules/
+npm-debug.log
+yarn-error.log
+package-lock.json
+yarn.lock
+
+
+# ═══════════════════════════════════════════════════════════
+# ARQUIVOS SENSÍVEIS (NUNCA COMMITAR!)
+# ═══════════════════════════════════════════════════════════
+
+# Configurações
+.env
+.env.local
+.env.production
+config.local.js
+
+# Chaves e credenciais
+*.key
+*.pem
+*.cert
+credentials.json
+
+# Senhas
+passwords.txt
+secrets.txt
+
+
+# ═══════════════════════════════════════════════════════════
+# IMAGENS ORIGINAIS NÃO OTIMIZADAS
+# ═══════════════════════════════════════════════════════════
+
+# Manter apenas versões otimizadas no repositório
+assets/images/originals/
+assets/images/*.psd
+assets/images/*.ai
+assets/images/*.sketch
+
+
+# ═══════════════════════════════════════════════════════════
+# ARQUIVOS DE RASCUNHO
+# ═══════════════════════════════════════════════════════════
+
+# Rascunhos e testes
+drafts/
+rascunhos/
+teste*.html
+test*.html
+*.draft.*
+
+
+# ═══════════════════════════════════════════════════════════
+# ARQUIVOS PESSOAIS
+# ═══════════════════════════════════════════════════════════
+
+# Anotações pessoais
+notas-pessoais.txt
+TODO-privado.md
+meus-lembretes.txt
+
+
+# ═══════════════════════════════════════════════════════════
+# ANALYTICS E TRACKING (não versionar IDs reais)
+# ═══════════════════════════════════════════════════════════
+
+# Substituir por variáveis antes de commitar
+# analytics-real.js
+# tracking-ids.txt
+
+
+# ═══════════════════════════════════════════════════════════
+# BUILDS E DIST (se usar no futuro)
+# ═══════════════════════════════════════════════════════════
+
+dist/
+build/
+.cache/
+
+
+# ═══════════════════════════════════════════════════════════
+# EXCEÇÕES - O QUE MANTER NO REPOSITÓRIO
+# ═══════════════════════════════════════════════════════════
+
+# SEMPRE versionar estes arquivos:
+!index.html
+!styles.css
+!script.js
+!privacidade.html
+!termos.html
+!README.md
+!QUICK-START.md
+!*.md
+!assets/images/.gitkeep
+
+
+# ═══════════════════════════════════════════════════════════
+# NOTA IMPORTANTE
+# ═══════════════════════════════════════════════════════════
+#
+# Antes de fazer push:
+# 1. Verifique se não há senhas ou keys
+# 2. Substitua IDs de analytics reais por placeholders
+# 3. Certifique-se que imagens estão otimizadas
+# 4. Remova qualquer arquivo .env ou config local
+#
+# ═══════════════════════════════════════════════════════════
